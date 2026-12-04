@@ -296,6 +296,24 @@
       .js .card.is-in:hover { transform: none; }
     }
 
+    /* SECTION: card-art */
+    .card { padding-bottom: 172px; }
+    .card-art {
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      width: 100%;
+      height: auto;
+      display: block;
+      pointer-events: none;
+      user-select: none;
+    }
+    .card > :not(.card-art) {
+      position: relative;
+      z-index: 1;
+    }
+
     /* SECTION: responsive */
     /* 平板：收窄留白 */
     @media (max-width: 900px) {
@@ -346,7 +364,7 @@
       }
 
       .cards { grid-template-columns: 1fr; gap: 1rem; }
-      .card { padding: 1.25rem; }
+      .card { padding: 1.25rem 1.25rem 170px; }
       .card h3 { font-size: 1.05rem; }
       .card p { font-size: 0.95rem; }
       .card .p-en { font-size: 0.9rem; }
@@ -403,18 +421,21 @@
       <div class="card-en">Reconfigurable Compute Platform</div>
       <p>面向机器人本体与边缘侧的可重构算力架构，按任务动态分配计算资源，兼顾实时控制与高吞吐推理。</p>
       <p class="p-en">A reconfigurable compute architecture for robot bodies and edge deployments, allocating compute per task while balancing real-time control and high-throughput inference.</p>
+      <img class="card-art" src="art-01-chip.png" alt="" width="1200" height="600" loading="lazy" decoding="async">
     </div>
     <div class="card">
       <h3>传感器与组件</h3>
       <div class="card-en">Sensors and Components</div>
       <p>提供视觉、力觉与环境感知模块及配套结构件，可按场景组合选型，缩短从样机到量产的周期。</p>
       <p class="p-en">Vision, force and environmental sensing modules with matched mechanical parts, configurable per scenario to shorten the path from prototype to production.</p>
+      <img class="card-art" src="art-02-sensor.png" alt="" width="1200" height="600" loading="lazy" decoding="async">
     </div>
     <div class="card">
       <h3>智能机器人</h3>
       <div class="card-en">Smart Robots</div>
       <p>覆盖移动操作与服务型机器人整机方案，集成感知、决策与执行，支持二次开发与场景定制。</p>
       <p class="p-en">Complete mobile manipulation and service robot platforms integrating perception, decision-making and actuation, open for secondary development and scenario customisation.</p>
+      <img class="card-art" src="art-03-robot.png" alt="" width="1200" height="600" loading="lazy" decoding="async">
     </div>
   </div>
 </section>
@@ -429,18 +450,21 @@
       <div class="card-en">Robotics System Development</div>
       <p>根据业务场景设计并开发机器人控制、感知与交互方案。</p>
       <p class="p-en">Design and develop robot control, perception and interaction solutions tailored to business scenarios.</p>
+      <img class="card-art" src="art-04-arm.png" alt="" width="1200" height="600" loading="lazy" decoding="async">
     </div>
     <div class="card">
       <h3>自动化解决方案</h3>
       <div class="card-en">Automation Solutions</div>
       <p>针对生产、运营或服务流程，提供自动化咨询与落地支持。</p>
       <p class="p-en">Provide automation consulting and implementation support for production, operations and service workflows.</p>
+      <img class="card-art" src="art-05-automation.png" alt="" width="1200" height="600" loading="lazy" decoding="async">
     </div>
     <div class="card">
       <h3>技术咨询与集成</h3>
       <div class="card-en">Technical Consulting &amp; Integration</div>
       <p>协助评估技术路线、集成现有系统，并降低实施风险。</p>
       <p class="p-en">Help evaluate technology roadmaps, integrate existing systems and reduce implementation risks.</p>
+      <img class="card-art" src="art-06-network.png" alt="" width="1200" height="600" loading="lazy" decoding="async">
     </div>
   </div>
 </section>
@@ -495,4 +519,3 @@
 
 </body>
 </html>
-<!-- deploy-check 2026-12-04: end-to-end deployment verification -->
